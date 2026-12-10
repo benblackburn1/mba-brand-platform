@@ -1,0 +1,309 @@
+{
+  "_source": "3.3.1 Primary Colors 525:1181, 3.3.2 Secondary Colors 525:1201, 3.3.4 Color Combinations 525:1484",
+  "colors": [
+    {
+      "id": "red",
+      "name": "Red",
+      "role": "primary",
+      "hex": "#f82b00",
+      "rgb": "248, 43, 0",
+      "cmyk": "0, 83, 100, 3",
+      "pantone": "2347 C, 2347 U",
+      "guide_share": "80%",
+      "use": "The brand colour. Logo, headlines and calls to action.",
+      "wcagAgainst": {
+        "maroon": {
+          "ratio": 3.26,
+          "grade": "AA-large"
+        },
+        "slate": {
+          "ratio": 2.14,
+          "grade": "fail"
+        },
+        "steel-blue": {
+          "ratio": 1.97,
+          "grade": "fail"
+        },
+        "black": {
+          "ratio": 5.34,
+          "grade": "AA"
+        },
+        "white": {
+          "ratio": 3.93,
+          "grade": "AA-large"
+        }
+      }
+    },
+    {
+      "id": "maroon",
+      "name": "Maroon",
+      "role": "primary",
+      "hex": "#5e1b0c",
+      "rgb": "94, 27, 12",
+      "cmyk": "0, 71, 87, 63",
+      "pantone": "7624 CP, 7634 UP",
+      "pantone_note": "The guide lists two different Pantone numbers for coated and uncoated (7624 and 7634). Confirm before print.",
+      "guide_share": "25%",
+      "use": "Expressive backgrounds, with Red or White on top.",
+      "wcagAgainst": {
+        "red": {
+          "ratio": 3.26,
+          "grade": "AA-large"
+        },
+        "slate": {
+          "ratio": 6.96,
+          "grade": "AA"
+        },
+        "steel-blue": {
+          "ratio": 6.43,
+          "grade": "AA"
+        },
+        "black": {
+          "ratio": 1.64,
+          "grade": "fail"
+        },
+        "white": {
+          "ratio": 12.82,
+          "grade": "AAA"
+        }
+      }
+    },
+    {
+      "id": "slate",
+      "name": "Slate",
+      "role": "secondary",
+      "hex": "#c1bfb7",
+      "rgb": "193, 191, 183",
+      "cmyk": "0, 1, 5, 24",
+      "pantone": "Warm Grey C, Warm Grey U",
+      "pantone_note": "The guide gives no Warm Grey number.",
+      "guide_share": "20%",
+      "use": "Neutral backgrounds and the Structural sector.",
+      "wcagAgainst": {
+        "red": {
+          "ratio": 2.14,
+          "grade": "fail"
+        },
+        "maroon": {
+          "ratio": 6.96,
+          "grade": "AA"
+        },
+        "steel-blue": {
+          "ratio": 1.08,
+          "grade": "fail"
+        },
+        "black": {
+          "ratio": 11.4,
+          "grade": "AAA"
+        },
+        "white": {
+          "ratio": 1.84,
+          "grade": "fail"
+        }
+      }
+    },
+    {
+      "id": "steel-blue",
+      "name": "Steel Blue",
+      "role": "secondary",
+      "hex": "#a0bcc9",
+      "rgb": "160, 188, 201",
+      "cmyk": "20, 6, 0, 21",
+      "pantone": "2204 C, 2204 U",
+      "guide_share": "20%",
+      "use": "A break from Red, and the Civil sector.",
+      "wcagAgainst": {
+        "red": {
+          "ratio": 1.97,
+          "grade": "fail"
+        },
+        "maroon": {
+          "ratio": 6.43,
+          "grade": "AA"
+        },
+        "slate": {
+          "ratio": 1.08,
+          "grade": "fail"
+        },
+        "black": {
+          "ratio": 10.53,
+          "grade": "AAA"
+        },
+        "white": {
+          "ratio": 1.99,
+          "grade": "fail"
+        }
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "role": "secondary",
+      "hex": "#000000",
+      "rgb": "0, 0, 0",
+      "cmyk": "0, 0, 0, 100",
+      "pantone": "Process Black",
+      "guide_share": "50%",
+      "use": "Body copy and informational type.",
+      "wcagAgainst": {
+        "red": {
+          "ratio": 5.34,
+          "grade": "AA"
+        },
+        "maroon": {
+          "ratio": 1.64,
+          "grade": "fail"
+        },
+        "slate": {
+          "ratio": 11.4,
+          "grade": "AAA"
+        },
+        "steel-blue": {
+          "ratio": 10.53,
+          "grade": "AAA"
+        },
+        "white": {
+          "ratio": 21,
+          "grade": "AAA"
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "role": "secondary",
+      "hex": "#ffffff",
+      "rgb": "255, 255, 255",
+      "cmyk": "0, 0, 0, 0",
+      "pantone": "N/A",
+      "guide_share": "50%",
+      "use": "Paper and the main ground.",
+      "wcagAgainst": {
+        "red": {
+          "ratio": 3.93,
+          "grade": "AA-large"
+        },
+        "maroon": {
+          "ratio": 12.82,
+          "grade": "AAA"
+        },
+        "slate": {
+          "ratio": 1.84,
+          "grade": "fail"
+        },
+        "steel-blue": {
+          "ratio": 1.99,
+          "grade": "fail"
+        },
+        "black": {
+          "ratio": 21,
+          "grade": "AAA"
+        }
+      }
+    }
+  ],
+  "combinations": [
+    {
+      "fg": "white",
+      "bg": "red",
+      "rank": "most common",
+      "ratio": 3.93,
+      "grade": "AA-large",
+      "text": "large text only"
+    },
+    {
+      "fg": "red",
+      "bg": "white",
+      "rank": "most common",
+      "ratio": 3.93,
+      "grade": "AA-large",
+      "text": "large text only"
+    },
+    {
+      "fg": "red",
+      "bg": "maroon",
+      "rank": "secondary",
+      "ratio": 3.26,
+      "grade": "AA-large",
+      "text": "large text only"
+    },
+    {
+      "fg": "white",
+      "bg": "maroon",
+      "rank": "secondary",
+      "ratio": 12.82,
+      "grade": "AAA",
+      "text": "any text"
+    },
+    {
+      "fg": "black",
+      "bg": "steel-blue",
+      "rank": "secondary",
+      "ratio": 10.53,
+      "grade": "AAA",
+      "text": "any text"
+    },
+    {
+      "fg": "black",
+      "bg": "slate",
+      "rank": "secondary",
+      "ratio": 11.4,
+      "grade": "AAA",
+      "text": "any text"
+    },
+    {
+      "fg": "white",
+      "bg": "steel-blue",
+      "rank": "secondary",
+      "ratio": 1.99,
+      "grade": "fail",
+      "text": "not for text"
+    },
+    {
+      "fg": "white",
+      "bg": "slate",
+      "rank": "secondary",
+      "ratio": 1.84,
+      "grade": "fail",
+      "text": "not for text"
+    }
+  ],
+  "shareNote": "The guide prints a usage share on each swatch. The shares add up to more than 100%, so read them as emphasis, not a rule.",
+  "systems": [
+    {
+      "id": "systems-grey",
+      "name": "Systems Grey",
+      "hex": "#73726f",
+      "rgb": "115, 114, 111",
+      "use": "Headlines, logo and line work on covers."
+    },
+    {
+      "id": "systems-light",
+      "name": "Systems Light",
+      "hex": "#e0dfdc",
+      "rgb": "224, 223, 220",
+      "use": "The drawing panel behind isometric illustrations."
+    },
+    {
+      "id": "slate",
+      "name": "Slate",
+      "hex": "#c1bfb7",
+      "rgb": "193, 191, 183",
+      "use": "Report ground under a multiplied photo."
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "hex": "#000000",
+      "rgb": "0, 0, 0",
+      "use": "Report headlines and details."
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "hex": "#ffffff",
+      "rgb": "255, 255, 255",
+      "use": "Top band and paper."
+    }
+  ]
+}

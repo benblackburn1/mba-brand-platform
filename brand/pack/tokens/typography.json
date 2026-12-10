@@ -1,0 +1,73 @@
+{
+  "_source": "3.2.1 Primary Typeface 539:37 and 539:61, 3.2.3 Type Hierarchy 525:1221, 4.2.2 Posts 525:9551",
+  "families": [
+    {
+      "family": "Aeonik",
+      "role": "primary",
+      "category": "sans-serif",
+      "weights": [
+        "Regular",
+        "Medium",
+        "Bold"
+      ],
+      "webFallback": "\"Figtree\", ui-sans-serif, system-ui, sans-serif",
+      "licensingNote": "Aeonik is a commercial typeface (CoType). The guide gives no licence terms and no font files ship here. The platform uses Figtree (SIL Open Font License) as the closest free match."
+    },
+    {
+      "family": "Aeonik Fono",
+      "role": "informational",
+      "category": "monospace",
+      "weights": [
+        "Medium"
+      ],
+      "webFallback": "\"DM Mono\", ui-monospace, monospace",
+      "licensingNote": "Aeonik Fono is commercial (CoType). The platform uses DM Mono (SIL Open Font License) instead."
+    }
+  ],
+  "scale": [
+    {
+      "name": "Headline",
+      "family": "Aeonik",
+      "weight": 700,
+      "size": "36 to 60 pt",
+      "webSizePx": 56,
+      "lineHeight": 1.05,
+      "usage": "Aeonik Bold, sparingly, for headlines."
+    },
+    {
+      "name": "Subheading",
+      "family": "Aeonik",
+      "weight": 500,
+      "size": "16 to 24 pt",
+      "webSizePx": 24,
+      "lineHeight": 1.2,
+      "usage": "Aeonik Medium for subheadings. Regular also allowed for subtitles."
+    },
+    {
+      "name": "Body",
+      "family": "Aeonik",
+      "weight": 400,
+      "size": "9 to 14 pt",
+      "webSizePx": 16,
+      "lineHeight": 1.5,
+      "usage": "Aeonik Regular for body copy."
+    },
+    {
+      "name": "Informational",
+      "family": "Aeonik Fono",
+      "weight": 500,
+      "size": "9 to 11 pt",
+      "webSizePx": 12,
+      "lineHeight": 1.35,
+      "usage": "Aeonik Fono Medium for links, addresses and detail lines."
+    }
+  ],
+  "rules": [
+    "Do not stray from this hierarchy.",
+    "Use Bold sparingly, for headlines. Medium for subheadings. Regular for body copy.",
+    "Use Medium on high-contrast backgrounds where Regular gets lost.",
+    "Use Aeonik Fono sparingly, for informational content.",
+    "In social posts, keep body copy at 14 pt or larger.",
+    "Copy over an image must be large and bold. Small type sits on a solid background."
+  ]
+}

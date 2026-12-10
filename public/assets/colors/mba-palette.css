@@ -1,0 +1,9 @@
+/* MBA Engineers palette. Generated from brand/mba-brand.json. */
+:root {
+  --mba-red: #F82B00; /* Red, RGB 248, 43, 0, CMYK 0, 83, 100, 3, Pantone 2347 C, 2347 U */
+  --mba-maroon: #5E1B0C; /* Maroon, RGB 94, 27, 12, CMYK 0, 71, 87, 63, Pantone 7624 CP, 7634 UP */
+  --mba-slate: #C1BFB7; /* Slate, RGB 193, 191, 183, CMYK 0, 1, 5, 24, Pantone Warm Grey C, Warm Grey U */
+  --mba-steel-blue: #A0BCC9; /* Steel Blue, RGB 160, 188, 201, CMYK 20, 6, 0, 21, Pantone 2204 C, 2204 U */
+  --mba-black: #000000; /* Black, RGB 0, 0, 0, CMYK 0, 0, 0, 100, Pantone Process Black */
+  --mba-white: #FFFFFF; /* White, RGB 255, 255, 255, CMYK 0, 0, 0, 0, Pantone N/A */
+}

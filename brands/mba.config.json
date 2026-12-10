@@ -1,0 +1,22 @@
+{
+  "$comment": "Instance config. Everything brand-specific that is not a brand fact lives here: names, the studio credit, the platform theme, fonts and storage keys. Brand facts live in brand/mba-brand.json, demo data in brand/mba-demo.json.",
+  "brand": "mba",
+  "display_name": "MBA Engineers",
+  "short_name": "MBA",
+  "platform_name": "MBA Engineers Brand Platform",
+  "studio_credit": "Build Design Studio",
+  "$studio_credit": "Shown in the rail footer, the page metadata and the standards file. Change it here; nothing else names the studio.",
+  "brand_json": "brand/mba-brand.json",
+  "demo_json": "brand/mba-demo.json",
+  "storage_prefix": "mba-platform",
+  "theme": {
+    "light": { "ground": "#FAFAFA", "panel": "#FFFFFF", "ink": "#000000", "accent": "red", "accent_ink": "white", "rail_active": "red" },
+    "dark": { "ground": "#0B0B0B", "panel": "#161616", "ink": "#FAFAFA", "accent": "red", "accent_ink": "white", "rail_active": "red" },
+    "$note": "Colour ids refer to brand/mba-brand.json palette; hex values are platform neutrals (the light ground is the guide's own page colour)."
+  },
+  "fonts": {
+    "sans": { "family": "Figtree", "stands_in_for": "Aeonik", "files": [["Figtree-Regular.woff2", 400], ["Figtree-Medium.woff2", 500], ["Figtree-Bold.woff2", 700]] },
+    "mono": { "family": "DM Mono", "stands_in_for": "Aeonik Fono", "files": [["DMMono-Regular.woff2", 400], ["DMMono-Medium.woff2", 500]] }
+  },
+  "dimension": { "radius_pill": "2px", "radius_card": "0px", "rail_w": "236px", "rail_w_min": "64px", "topbar_h": "56px" }
+}

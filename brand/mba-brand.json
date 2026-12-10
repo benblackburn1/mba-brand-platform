@@ -1,0 +1,338 @@
+{
+  "$comment": "The MBA Engineers brand, as data. Source: the MBA Figma guide (file DJOBDWMLElDRmwkQZiWzkb, page 24.02.03-Working Final Design Guide, Writing Guide and DNA Guide) and the MBA Systems file (0stneQVd4FhnwMbJjql04N). Every value carries the frame it came from in `source`. Edit here, then `npm run brand` regenerates tokens, the standards file and the download pack.",
+  "meta": {
+    "brand": "MBA Engineers",
+    "short": "MBA",
+    "version": "1.0.0",
+    "updated": "2026-12-10",
+    "site": "https://www.mbasei.com",
+    "contact_note": "Brand questions go to the MBA brand contact named in the guide.",
+    "guide_credit": "Build Design Studio"
+  },
+  "dna": {
+    "source": "DNA Guide, Brand DNA frame 577:10154 and Core DNA frame 564:7948",
+    "purpose": "Building communities that stand the test of time.",
+    "purpose_note": "The guide reads 'Building community that stand the test of time'. The platform shows the grammatical form; confirm with MBA.",
+    "position": "Engineering projects from the ground up.",
+    "persona": "Owners and architects",
+    "principles": ["Full Support", "From Every Angle", "Established", "Here for Good"]
+  },
+  "messaging": {
+    "source": "Writing Guide, Message Themes 515:15658 and 515:15814, Core and Supporting Messages 515:15533, 515:15540, 515:15548, 515:15556",
+    "core": {
+      "id": "full-support",
+      "name": "Full Support",
+      "line": "Comprehensive service from start to finish.",
+      "overview": "MBA Engineers provides comprehensive, full-service engineering solutions, offering support at every step of the process. From concept to completion, they stand by their clients to ensure projects are executed with precision, care, and reliability.",
+      "headlines": ["Full Support.", "From the Ground Up.", "Every detail matters.", "End-to-end support.", "Always available, always reliable."]
+    },
+    "supporting": [
+      {
+        "id": "established",
+        "name": "Established",
+        "line": "A century of experience and expertise.",
+        "overview": "With nearly a century of experience, MBA Engineers brings deep expertise to every project, with reliable, time-tested solutions.",
+        "headlines": ["Tried and True.", "Century of experience.", "Proven over time."]
+      },
+      {
+        "id": "here-for-good",
+        "name": "Here for Good",
+        "line": "Committed to long-term relationships and doing things the right way.",
+        "overview": "MBA Engineers is committed to long-term relationships and to the communities it serves. Integrity drives the work, clients come first, and projects are built with care and purpose.",
+        "headlines": ["Here for Good.", "The Right Way.", "Building Integrity.", "Long-term relationships."]
+      },
+      {
+        "id": "from-every-angle",
+        "name": "From Every Angle",
+        "line": "Thoughtful, detailed, and precise execution.",
+        "overview": "MBA Engineers approaches each project with a holistic, multi-disciplinary view so no detail is overlooked, from start to finish.",
+        "headlines": ["From Every Angle.", "Strategic execution from every angle.", "Nothing left unchecked.", "Every challenge, every opportunity.", "Measured.", "Pragmatic Process."]
+      }
+    ],
+    "keywords": ["From the Ground Up", "Full-service expertise", "Structural, Civil, and Geotechnical", "Comprehensive engineering solutions", "Willing and able", "Always available, always reliable", "Every detail matters", "End-to-end support", "Seamless collaboration", "Hands-on guidance", "Client-focused service", "Thorough at every step", "Problem-solving at every turn", "Partner in progress", "Tailored solutions for each project"],
+    "one_liners": {
+      "source": "Writing Guide 3.2 One-Liners, frame 515:18521",
+      "mba": "We provide full-service engineering solutions with a commitment to building lasting relationships and delivering results that stand the test of time.",
+      "civil": "From foundational infrastructure to innovative design, we ensure every project is built to last.",
+      "structural": "Strong, reliable, and precise solutions for projects of every scale.",
+      "geotechnical": "Engineering that understands the ground beneath you, ensuring safety and stability."
+    },
+    "about": {
+      "source": "Writing Guide 3.3 About Us, frame 515:18547",
+      "text": "At MBA Engineers, we bring nearly a century of experience and a commitment to full-service engineering solutions. From structural to geotechnical, we offer a comprehensive approach tailored to the unique needs of every client. What sets us apart is more than our technical expertise. It is our dedication to building strong, lasting relationships and making meaningful contributions to the communities we serve."
+    },
+    "empathy": {
+      "source": "Writing Guide 3.4 Empathy Statements, frame 515:18559",
+      "statements": [
+        "We understand how overwhelming it can feel to manage complex projects while balancing budgets and timelines.",
+        "We know the stress that comes from feeling unsure whether a partner truly has your back.",
+        "We understand how important it is to keep your building safe and reliable."
+      ]
+    },
+    "proof_lines": {
+      "source": "Design guide 4.1.2 Postcard Mailers 525:9155, 4.1.3 One-Sheeters 525:9187, mbasei.com",
+      "lines": [
+        "The foundation for every project is more than just concrete. It is trust, experience, and a commitment to excellence.",
+        "You have our full support.",
+        "At MBA the projects we engineer are here for good.",
+        "Before anything rises, we study what lies below."
+      ]
+    }
+  },
+  "voice": {
+    "source": "Writing Guide 2.4.2 Style 519:18716 and 2.4.3 Tips 519:18724",
+    "style": {
+      "do": [
+        "Use clear, active language that speaks to client needs.",
+        "Highlight practical benefits and real-world applications.",
+        "Balance professionalism with a relatable tone."
+      ],
+      "dont": ["Overwhelm with technical jargon or formal phrasing."]
+    },
+    "tips": [
+      { "name": "Be brief", "rule": "Ask what the main point is and how to get there as quickly as possible." },
+      { "name": "Connect the dots", "rule": "Each sentence builds on the one before it. Read the paragraph out loud before publishing." },
+      { "name": "Write the one-sentence version first", "rule": "Then build from there, and cut words that are irrelevant, redundant or in the way." },
+      { "name": "Think social post, not white paper", "rule": "Short statements have more impact than long narratives." },
+      { "name": "Know your audience", "rule": "An outreach message to a property owner sounds different from a post on social media." }
+    ],
+    "checklist": {
+      "source": "Design Checklist 525:9743 and Writing Guide Remember 519:18890",
+      "intro": "You don't have to be perfect to connect with an audience. Consistency is key above all else.",
+      "items": ["Less is more. Present only critical information.", "Make sure the asset fits the brand snapshot.", "Proper hierarchy. Information reads in the order you want.", "Brand alignment. The material shows a core part of what makes MBA Engineers unique."]
+    },
+    "not_used": "The Writing Guide's Tone of Voice frame (515:18448) and parts of Style (519:18716) carry template text written for another brand (a travel brand). Those parts are left out; only the MBA-specific Do and Don't list is used."
+  },
+  "color": {
+    "source": "3.3.1 Primary Colors 525:1181, 3.3.2 Secondary Colors 525:1201, 3.3.4 Color Combinations 525:1484",
+    "intro": "Use the palette boldly, with the neutrals. Red on White and White on Red are the most common pairs.",
+    "palette": [
+      { "id": "red", "name": "Red", "role": "primary", "hex": "#F82B00", "rgb": "248, 43, 0", "cmyk": "0, 83, 100, 3", "pantone": "2347 C, 2347 U", "guide_share": "80%", "use": "The brand colour. Logo, headlines and calls to action." },
+      { "id": "maroon", "name": "Maroon", "role": "primary", "hex": "#5E1B0C", "rgb": "94, 27, 12", "cmyk": "0, 71, 87, 63", "pantone": "7624 CP, 7634 UP", "pantone_note": "The guide lists two different Pantone numbers for coated and uncoated (7624 and 7634). Confirm before print.", "guide_share": "25%", "use": "Expressive backgrounds, with Red or White on top." },
+      { "id": "slate", "name": "Slate", "role": "secondary", "hex": "#C1BFB7", "rgb": "193, 191, 183", "cmyk": "0, 1, 5, 24", "pantone": "Warm Grey C, Warm Grey U", "pantone_note": "The guide gives no Warm Grey number.", "guide_share": "20%", "use": "Neutral backgrounds and the Structural sector." },
+      { "id": "steel-blue", "name": "Steel Blue", "role": "secondary", "hex": "#A0BCC9", "rgb": "160, 188, 201", "cmyk": "20, 6, 0, 21", "pantone": "2204 C, 2204 U", "guide_share": "20%", "use": "A break from Red, and the Civil sector." },
+      { "id": "black", "name": "Black", "role": "secondary", "hex": "#000000", "rgb": "0, 0, 0", "cmyk": "0, 0, 0, 100", "pantone": "Process Black", "guide_share": "50%", "use": "Body copy and informational type." },
+      { "id": "white", "name": "White", "role": "secondary", "hex": "#FFFFFF", "rgb": "255, 255, 255", "cmyk": "0, 0, 0, 0", "pantone": "N/A", "guide_share": "50%", "use": "Paper and the main ground." }
+    ],
+    "ground": { "hex": "#FAFAFA", "note": "Observed page colour of the guide (rgb 250, 250, 250). Used as the platform's light ground, not a brand colour." },
+    "share_note": "The guide prints a usage share on each swatch. The shares add up to more than 100%, so read them as emphasis, not a rule.",
+    "combinations": [
+      { "fg": "white", "bg": "red", "rank": "most common" },
+      { "fg": "red", "bg": "white", "rank": "most common" },
+      { "fg": "red", "bg": "maroon", "rank": "secondary" },
+      { "fg": "white", "bg": "maroon", "rank": "secondary" },
+      { "fg": "black", "bg": "steel-blue", "rank": "secondary" },
+      { "fg": "black", "bg": "slate", "rank": "secondary" },
+      { "fg": "white", "bg": "steel-blue", "rank": "secondary" },
+      { "fg": "white", "bg": "slate", "rank": "secondary" }
+    ],
+    "overlays": {
+      "source": "3.3.3 Color Overlays 525:1261, 4.5.1 Brand Sectors 525:9431",
+      "intro": "Sector covers start from a black and white photo, then a colour layer on top. Follow the recipe exactly.",
+      "recipes": [
+        { "sector": "Geotechnical Engineering", "colour": "maroon", "steps": ["Black and white image", "Black fill at 20%", "Maroon layer, blend mode Screen"] },
+        { "sector": "Civil Engineering", "colour": "steel-blue", "steps": ["Black and white image", "Black fill at 50%", "Steel Blue layer, blend mode Screen"] },
+        { "sector": "Structural Engineering", "colour": "slate", "steps": ["Black and white image", "Black fill at 20%", "Slate layer, blend mode Hard Light"] }
+      ]
+    }
+  },
+  "type": {
+    "source": "3.2.1 Primary Typeface 539:37 and 539:61, 3.2.3 Type Hierarchy 525:1221, 4.2.2 Posts 525:9551",
+    "families": [
+      { "id": "sans", "name": "Aeonik", "role": "primary", "weights": ["Regular", "Medium", "Bold"], "web": "Figtree", "web_weights": [400, 500, 700], "licence": "Aeonik is a commercial typeface (CoType). The guide gives no licence terms and no font files ship here. The platform uses Figtree (SIL Open Font License) as the closest free match.", "why": "Chosen for its approachability. Round, clear letterforms that stand the test of time." },
+      { "id": "mono", "name": "Aeonik Fono", "role": "informational", "weights": ["Medium"], "web": "DM Mono", "web_weights": [400, 500], "licence": "Aeonik Fono is commercial (CoType). The platform uses DM Mono (SIL Open Font License) instead.", "why": "Links, addresses and small informational type. Use sparingly." }
+    ],
+    "scale": [
+      { "id": "headline", "name": "Headline", "family": "sans", "weight": 700, "print": "36 to 60 pt", "use": "Aeonik Bold, sparingly, for headlines.", "size_px": 56, "line_height": 1.05, "tracking": "-0.02em" },
+      { "id": "subhead", "name": "Subheading", "family": "sans", "weight": 500, "print": "16 to 24 pt", "use": "Aeonik Medium for subheadings. Regular also allowed for subtitles.", "size_px": 24, "line_height": 1.2, "tracking": "-0.01em" },
+      { "id": "body", "name": "Body", "family": "sans", "weight": 400, "print": "9 to 14 pt", "use": "Aeonik Regular for body copy.", "size_px": 16, "line_height": 1.5, "tracking": "0" },
+      { "id": "info", "name": "Informational", "family": "mono", "weight": 500, "print": "9 to 11 pt", "use": "Aeonik Fono Medium for links, addresses and detail lines.", "size_px": 12, "line_height": 1.35, "tracking": "0.02em" }
+    ],
+    "rules": [
+      "Do not stray from this hierarchy.",
+      "Use Bold sparingly, for headlines. Medium for subheadings. Regular for body copy.",
+      "Use Medium on high-contrast backgrounds where Regular gets lost.",
+      "Use Aeonik Fono sparingly, for informational content.",
+      "In social posts, keep body copy at 14 pt or larger.",
+      "Copy over an image must be large and bold. Small type sits on a solid background."
+    ]
+  },
+  "logo": {
+    "source": "3.1 Logos 525:1856, 3.1.1 525:938, 3.1.2 525:978, 3.1.3 525:988, 3.1.4 525:1334, 3.1.5 525:1354 and 525:1422, 4.2.1 Favicons 525:9328",
+    "min_size": { "value": "50 pt or 0.75 in (primary logo)", "source": "Older Design Guide page, frame 494:774. The final guide page drops this value; kept here from the older page." },
+    "variants": [
+      { "id": "primary", "name": "Primary logo", "rule": "The brand logo. Use it to represent MBA as a whole. Locked artwork: never alter it." },
+      { "id": "logomark", "name": "Logomark", "rule": "The M of MBA, built for clarity, weight and angularity. Use in page corners or full width at the top or bottom." },
+      { "id": "logotype", "name": "Logotype", "rule": "The full name, fully legible. Use in page corners." },
+      { "id": "mba-logo", "name": "MBA logo", "rule": "Short version of the primary logo for tight spaces." },
+      { "id": "mba-letters", "name": "MBA letters", "rule": "Can stand alone, but the MBA logo, logotype or logomark is preferred." },
+      { "id": "submarks", "name": "Submarks", "rule": "Civil, Structural and Geotechnical. Use only when speaking or writing about that service." }
+    ],
+    "files": [
+      { "id": "primary", "colourways": ["red", "white", "black", "maroon"] },
+      { "id": "logomark", "colourways": ["red", "white", "black", "maroon"], "png_width": 1600 },
+      { "id": "logotype", "colourways": ["red", "white", "black", "maroon"] },
+      { "id": "mba-logo", "colourways": ["red", "white", "black", "maroon"] },
+      { "id": "mba-letters", "colourways": ["red", "white", "black"], "png_width": 1200 },
+      { "id": "submark-civil", "colourways": ["red", "white", "black"] },
+      { "id": "submark-structural", "colourways": ["red", "white", "black"] },
+      { "id": "submark-geotechnical", "colourways": ["red", "white", "black"] },
+      { "id": "submark-civil-stacked", "colourways": ["red", "white", "black"], "png_width": 1200 },
+      { "id": "submark-structural-stacked", "colourways": ["red", "white", "black"], "png_width": 1200 },
+      { "id": "submark-geotechnical-stacked", "colourways": ["red", "white", "black"], "png_width": 1200 }
+    ],
+    "colour_rules": ["Red on White first, White on Red second.", "Red or White on Maroon for expressive pieces.", "Black on Steel Blue or Slate.", "White over photos, on a low-contrast area of the image."],
+    "avatar": "Use the logomark alone, White on a Red square or circle, with clear space on every side. Secondary colours are allowed for events and seasons; Red is preferred.",
+    "donts": ["Do not redraw, stretch, rotate or outline the primary logo.", "Do not recolour outside the palette.", "Do not place the logo on a busy, high-contrast part of a photo.", "Do not use a submark unless the piece is about that service."]
+  },
+  "graphics": {
+    "source": "3.5.1 Geometric Graphics 525:1018, 3.5.2 Graphics Usage 525:1032, 525:1046, 525:1060, 3.5.3 Outlined Logo 525:1074, 2.2 Graphic Elements 525:1577",
+    "rules": [
+      "Geometric shapes go over photos and are always cropped by the frame.",
+      "Crop the shape so it adds to the composition of the image.",
+      "The outlined logomark is for high-impact pieces. Use it large, across the width of the layout.",
+      "When the outlined mark is used, the MBA logotype appears on the same piece.",
+      "Both work best on low-contrast images. Use sparingly."
+    ],
+    "files": [
+      { "id": "geometric-1", "colourways": ["red", "maroon", "white"] },
+      { "id": "geometric-2", "colourways": ["red", "maroon", "white"] },
+      { "id": "geometric-3", "colourways": ["red", "maroon", "white"] },
+      { "id": "outlined-mark", "colourways": ["white", "black", "red", "maroon"] }
+    ]
+  },
+  "imagery": {
+    "source": "3.4 Photography 525:1891, 3.4.1 Portrait 525:1137, 3.4.2 Company Culture 525:1144, 525:1151, 525:1156, 3.4.3 On-Site 525:1165, 525:1173, 2.2 Photography 525:1605",
+    "rules": [
+      "Use a mix of black and white and colour photography.",
+      "Cover three settings: in the office, in progress on site, and finished work.",
+      "Portraits: plain backdrop, natural expression, real people from MBA.",
+      "Pick low-contrast areas for any type or logo placed on a photo."
+    ],
+    "categories": [
+      { "id": "portrait", "name": "Portrait", "frame": "525:1137" },
+      { "id": "culture", "name": "Company culture", "frame": "525:1144, 525:1151, 525:1156" },
+      { "id": "onsite", "name": "On-site", "frame": "525:1165, 525:1173, 525:1074" }
+    ],
+    "photos": [
+      { "id": "portrait-1", "category": "portrait", "alt": "Portrait of an MBA engineer in a white shirt", "tone": "colour", "orientation": "portrait" },
+      { "id": "portrait-2", "category": "portrait", "alt": "Seated portrait of an MBA team member", "tone": "colour", "orientation": "portrait" },
+      { "id": "portrait-3", "category": "portrait", "alt": "Seated portrait of an MBA leader in a blue suit", "tone": "colour", "orientation": "portrait" },
+      { "id": "office-review", "category": "culture", "alt": "Engineers reviewing a drawing on a wall screen", "tone": "bw", "orientation": "landscape" },
+      { "id": "office-desk-bw", "category": "culture", "alt": "Engineer marking up plans at a desk", "tone": "bw", "orientation": "landscape" },
+      { "id": "office-plans", "category": "culture", "alt": "Hands over a floor plan on a table", "tone": "colour", "orientation": "landscape" },
+      { "id": "office-studio-bw", "category": "culture", "alt": "The MBA office floor", "tone": "bw", "orientation": "landscape" },
+      { "id": "office-standing", "category": "culture", "alt": "Engineer standing at a desk in the office", "tone": "colour", "orientation": "portrait" },
+      { "id": "office-collab", "category": "culture", "alt": "Two engineers working over drawings", "tone": "colour", "orientation": "portrait" },
+      { "id": "office-smile-bw", "category": "culture", "alt": "Engineer at his workstation", "tone": "bw", "orientation": "landscape" },
+      { "id": "office-pointing", "category": "culture", "alt": "Engineers talking through a model on screen", "tone": "colour", "orientation": "landscape" },
+      { "id": "office-drawings", "category": "culture", "alt": "Construction drawings spread on a desk", "tone": "colour", "orientation": "landscape" },
+      { "id": "site-walk-bw", "category": "onsite", "alt": "Two engineers walking a site beside a retaining wall", "tone": "bw", "orientation": "landscape" },
+      { "id": "site-column", "category": "onsite", "alt": "Concrete column rising with a crane load", "tone": "colour", "orientation": "portrait" },
+      { "id": "site-concrete-bw", "category": "onsite", "alt": "Formed concrete walls on site", "tone": "bw", "orientation": "portrait" },
+      { "id": "site-street", "category": "onsite", "alt": "Team pointing out a building from the street", "tone": "colour", "orientation": "landscape" },
+      { "id": "site-scaffold", "category": "onsite", "alt": "Engineers in vests reviewing plans under red shoring", "tone": "colour", "orientation": "landscape" },
+      { "id": "site-measure", "category": "onsite", "alt": "Engineer measuring rebar on a deck", "tone": "colour", "orientation": "landscape" },
+      { "id": "site-steel-bw", "category": "onsite", "alt": "Steel frame against a cloudy sky", "tone": "bw", "orientation": "landscape" },
+      { "id": "site-plans-bw", "category": "onsite", "alt": "Engineer holding plans on an open site", "tone": "bw", "orientation": "landscape" },
+      { "id": "site-rebar", "category": "onsite", "alt": "Overhead view of an engineer measuring rebar", "tone": "colour", "orientation": "landscape" }
+    ],
+    "not_used": "Layers named after Midjourney prompts and Pexels or Unsplash downloads (for example in 525:9551 and 525:1617) are stock or AI stand-ins. They are left out of the library."
+  },
+  "principles": {
+    "source": "1.1 Alignment 525:859, 1.2 Contrast 525:899, 1.3 Hierarchy 525:918",
+    "items": [
+      { "name": "Alignment brings focus", "rule": "Align text, images and the logo to a grid. Left-align to the grid's left edge." },
+      { "name": "Contrast provides definition", "rule": "Separate image and information with a colour block. Save the bright Red for the call to action." },
+      { "name": "Hierarchy gives clarity", "rule": "Make the headline bigger and bold so it reads first. Set the call to action smaller." }
+    ],
+    "note": "The example pages for these principles use placeholder sample copy for another company. That copy is not used."
+  },
+  "features": {
+    "source": "2.2 Design Features 525:1851, 525:1524, 525:1650, 525:1553, 525:1577, 525:1605, 525:1617, Snapshot 525:1486 and 525:1494",
+    "items": [
+      { "id": "functional", "name": "Functional application", "rule": "Red on White is the default. White on Red is the bold second.", "share": null },
+      { "id": "expressive", "name": "Expressive application", "rule": "Maroon ground with Red logo and type, paired with information on White.", "share": "About 15 to 20% of pieces" },
+      { "id": "device", "name": "Organizational device", "rule": "Put information inside a box. Add corner crosshairs when there is a lot of it.", "share": "About 20% of pieces" },
+      { "id": "graphic", "name": "Graphic elements", "rule": "Outlined logomark and geometric shapes over low-contrast photos.", "share": null },
+      { "id": "photography", "name": "Photography", "rule": "Mix black and white with colour. Office, in progress, finished.", "share": null },
+      { "id": "overlays", "name": "Colour overlays", "rule": "Secondary colours over photos for a break from Red and to mark a sector.", "share": null }
+    ]
+  },
+  "grid": {
+    "_inferred": true,
+    "note": "The guide shows grid alignment (1.1) but gives no column spec. Observed in the 1920 x 1080 guide pages: a left text column of about 25%, a hairline divider, content to the right, about 30 px outer margin at 1920.",
+    "breakpoints": { "mobile": { "columns": 4, "margin": 16, "gutter": 16 }, "tablet": { "columns": 8, "margin": 32, "gutter": 24 }, "desktop": { "columns": 12, "margin": 48, "gutter": 24, "max": 1320 } }
+  },
+  "applications": {
+    "source": "4.1 In Print 525:1913, 525:9068, 525:9155, 525:9187, 525:9262, 525:9271, 525:9300; 4.2 Social 525:1927, 525:9328, 525:9551, 525:9621; 4.3 PowerPoint 525:1950, 525:9369, 525:9508; 4.4 Signage 525:1960, 525:9419, 525:9496, 525:9502; 4.5 Sectors 525:1970, 525:9431; 4.6 Apparel 525:1939, 525:9476, 525:9484, 525:9490; File Types 525:1734",
+    "items": [
+      { "group": "Print", "name": "Reports", "rule": "Logomark right at the page corner. Copy over the photo is large and bold. Body and details sit on a solid block." },
+      { "group": "Print", "name": "Postcard mailers", "rule": "Black and white photo, a Red block with a boxed statement, the White logomark and mbasei.com." },
+      { "group": "Print", "name": "One-sheeters", "rule": "Photo header with the logotype, then service sections with Red Bold sector names." },
+      { "group": "Print", "name": "Business cards", "rule": "MBA mark centred and easy to see. Names and titles in Red Aeonik. Details in Black Aeonik Fono." },
+      { "group": "Print", "name": "Letterheads", "rule": "Red logotype at the top, details in Aeonik Fono, the Red logomark at the foot." },
+      { "group": "Print", "name": "Drawings", "rule": "Use the full MBA logo on drawings, or the logomark when space is tight." },
+      { "group": "Social", "name": "Avatars and headers", "rule": "White logomark on Red, square or circle. Headers use a colour photo that shows MBA at work." },
+      { "group": "Social", "name": "Posts", "rule": "Aeonik over photos, in a brand colour that contrasts with the image. Body copy no smaller than 14 pt." },
+      { "group": "Social", "name": "Graphic posts", "rule": "Large messages and the logomark. Geometric shapes add depth; use sparingly." },
+      { "group": "Slides", "name": "Opening slides", "rule": "Red on Maroon when headings are large. The MBA mark works alone at large scale. Details in Aeonik Fono." },
+      { "group": "Slides", "name": "Over photos", "rule": "Outlined logomark over photos for depth. Lower-contrast black and white images take the logo best." },
+      { "group": "Signage", "name": "Site and campus signs", "rule": "The focal logo or copy is large enough to read at a distance. Red for visibility. Check cropping and alignment." },
+      { "group": "Sectors", "name": "Sector materials", "rule": "Secondary colours mark each discipline: Maroon for Geotechnical, Steel Blue for Civil, Slate for Structural." },
+      { "group": "Apparel", "name": "Vests and helmets", "rule": "Large MBA mark in a brand colour that contrasts with the garment." },
+      { "group": "Apparel", "name": "Badges", "rule": "Clear, legible type and a clear MBA logomark." },
+      { "group": "Apparel", "name": "Pencils", "rule": "Maroon on Red." }
+    ],
+    "images": [
+      { "id": "signage-site", "frame": "525:9419", "alt": "Site fence banner reading From The Ground Up" },
+      { "id": "signage-wall", "frame": "525:9496", "alt": "Construction wall wrapped in the Red MBA logomark" },
+      { "id": "signage-lightbox", "frame": "525:9502", "alt": "Lit department sign with the Red logomark" },
+      { "id": "apparel-site", "frame": "525:9476", "alt": "Hard hat and vest with the MBA mark" },
+      { "id": "apparel-pencil", "frame": "525:9490", "alt": "Red pencil printed with the MBA logo in Maroon" }
+    ],
+    "file_types": [
+      { "use": "Web", "types": "PNG for transparent images such as logos. JPEG for photos. SVG for scalable logos and icons." },
+      { "use": "Slides and media", "types": "JPEG or PNG for static images. GIF for simple animation. MP4 for video." },
+      { "use": "Print", "types": "TIFF for high-resolution images. PDF for layouts. EPS for vector artwork." }
+    ]
+  },
+  "systems": {
+    "source": "MBA Systems file 0stneQVd4FhnwMbJjql04N, frames 56:2285, 56:2429, 56:2339, 51:290, 51:325",
+    "name": "MBA Systems",
+    "intro": "MBA Systems is MBA's systems division. Its covers use greys and black, isometric drawings and black and white photos.",
+    "palette": [
+      { "id": "systems-grey", "name": "Systems Grey", "hex": "#73726F", "rgb": "115, 114, 111", "use": "Headlines, logo and line work on covers." },
+      { "id": "systems-light", "name": "Systems Light", "hex": "#E0DFDC", "rgb": "224, 223, 220", "use": "The drawing panel behind isometric illustrations." },
+      { "id": "slate", "name": "Slate", "hex": "#C1BFB7", "rgb": "193, 191, 183", "use": "Report ground under a multiplied photo." },
+      { "id": "black", "name": "Black", "hex": "#000000", "rgb": "0, 0, 0", "use": "Report headlines and details." },
+      { "id": "white", "name": "White", "hex": "#FFFFFF", "rgb": "255, 255, 255", "use": "Top band and paper." }
+    ],
+    "logo_colourways": ["systems-grey", "black", "white"],
+    "illustrations": [
+      { "id": "iso-electrical", "name": "Electrical", "frame": "56:2285" },
+      { "id": "iso-mechanical", "name": "Mechanical", "frame": "56:2429" },
+      { "id": "iso-plumbing", "name": "Plumbing", "frame": "56:2339" }
+    ],
+    "photos": [
+      { "id": "systems-pipes-bw", "alt": "Black and white ceiling of pipe runs", "frame": "51:290", "placeholder": true, "note": "Stock photo in the Figma file (Pexels). Placeholder until MBA Systems has its own photography." },
+      { "id": "systems-pipes-light", "alt": "Pale pipe junctions under a ceiling", "frame": "51:325", "placeholder": true, "note": "Stock photo in the Figma file (Pexels). Placeholder until MBA Systems has its own photography." }
+    ],
+    "rules": [
+      "Covers: White top band with the MBA Systems logo and a two-line headline in Systems Grey, Bold, tight tracking.",
+      "Below it, a Systems Light panel with corner crosshairs, a small project and version note, and one isometric drawing.",
+      "Isometric drawings are flat Systems Grey with Systems Light seams. No gradients, no colour.",
+      "Reports: Black Bold headline on White or Slate, informational lines in the mono face, a black and white photo below.",
+      "No Red. MBA Systems speaks in greys and black."
+    ]
+  },
+  "not_used": {
+    "frames": {
+      "691:308": "A video layer named Homegrown+Messaging_Web, not MBA material.",
+      "691:376": "Cartoon mascot illustration from another project, not MBA material.",
+      "691:409": "Cartoon mascot illustration from another project, not MBA material.",
+      "691:433": "Cartoon mascot illustration from another project, not MBA material.",
+      "691:814": "Stationery mockup image layer with a zero size; nothing renders."
+    }
+  }
+}

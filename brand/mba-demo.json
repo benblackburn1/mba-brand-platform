@@ -1,0 +1,69 @@
+{
+  "$comment": "Defaults behind Overview and Make. Real where a source exists (Figma guide, mbasei.com, Ben's audience notes); everything else starts empty so MBA can fill it in. Viewer edits are saved in the browser and can be exported as JSON in this same shape, then pasted back here.",
+  "as_of": "2026-12-10",
+  "overview": {
+    "label": "MBA Engineers brand strategy",
+    "stands_for": "Full Support.",
+    "stands_for_line": "Comprehensive service from start to finish.",
+    "stands_for_source": "Writing Guide, Core Message (515:15533)",
+    "who": "Property owners and facility managers, and the architects who design with them.",
+    "positioning": "",
+    "positioning_hint": "One line on how MBA is different. The DNA Guide offers: Engineering projects from the ground up.",
+    "services": ["Civil", "Structural", "Geotechnical"],
+    "markets": [
+      { "name": "Institutional", "items": ["Education", "Higher Education", "Healthcare"] },
+      { "name": "Industrial", "items": ["Utility and Industrial", "Parking", "Commercial"] },
+      { "name": "Commercial", "items": ["Hospitality", "Athletics", "Specialty", "Municipal"] },
+      { "name": "Residential", "items": ["Subdivision", "Multi-Family"] }
+    ],
+    "projects": ["UAB Science and Engineering Complex", "Coca-Cola Amphitheater", "Homewood Public Safety Center", "Parkside Dolly Ridge Retail Center"]
+  },
+  "audiences": [
+    {
+      "id": "owners",
+      "rank": "Primary",
+      "name": "Owners and facility managers",
+      "who": "The people responsible for the building and everyone inside it.",
+      "message": "We understand how important it is to keep your building safe and reliable.",
+      "message_source": "Writing Guide, Empathy Statements (515:18559)",
+      "pillar": "full-support",
+      "goal": ""
+    },
+    {
+      "id": "architects",
+      "rank": "Secondary",
+      "name": "Architects",
+      "who": "Design partners who need engineering that respects the vision.",
+      "message": "Structural solutions that reinforce the vision of architects and the needs of owners.",
+      "message_source": "Writing Guide, Collateral example (525:9828)",
+      "pillar": "from-every-angle",
+      "goal": ""
+    }
+  ],
+  "goals": [
+    { "id": "goal-1", "name": "", "target": "", "current": "", "progress": 0, "due": "", "note": "" },
+    { "id": "goal-2", "name": "", "target": "", "current": "", "progress": 0, "due": "", "note": "" },
+    { "id": "goal-3", "name": "", "target": "", "current": "", "progress": 0, "due": "", "note": "" }
+  ],
+  "map": {
+    "grounded": false,
+    "note": "No competitor research yet. Name the axes and add firms to see where MBA has room.",
+    "x": { "low": "One discipline", "high": "Civil, structural and geotechnical together" },
+    "y": { "low": "Project by project", "high": "Long-term partner" },
+    "players": [
+      { "id": "mba", "name": "MBA Engineers", "x": 85, "y": 80, "us": true }
+    ],
+    "white_space": ""
+  },
+  "division": {
+    "name": "MBA Systems",
+    "line": "MBA's systems division. Greys, black and isometric drawings.",
+    "href": "/library/systems"
+  },
+  "drafts": [
+    { "id": "d1", "brand": "mba", "template": "photo-headline", "format": "portrait", "audience": "owners", "photo": "site-scaffold", "headline": "Tried and True.", "body": "A century of experience, on site with you.", "pillar": "established" },
+    { "id": "d2", "brand": "mba", "template": "outlined-mark", "format": "square", "audience": "architects", "photo": "", "headline": "Full Support.", "body": "Civil, structural and geotechnical, under one roof.", "pillar": "full-support", "ground": "steel-blue" },
+    { "id": "d3", "brand": "mba", "template": "statement-block", "format": "landscape", "audience": "owners", "photo": "office-smile-bw", "headline": "Nothing left unchecked.", "body": "We understand how important it is to keep your building safe and reliable.", "pillar": "from-every-angle" },
+    { "id": "d4", "brand": "systems", "template": "iso-cover", "format": "portrait", "audience": "owners", "photo": "iso-mechanical", "headline": "Mechanical Systems Layout & Report", "body": "Project name", "pillar": "from-every-angle" }
+  ]
+}

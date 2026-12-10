@@ -1,0 +1,744 @@
+[
+  {
+    "variant": "primary",
+    "colorway": "red",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/red/primary.svg"
+  },
+  {
+    "variant": "primary",
+    "colorway": "red",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/red/primary.png"
+  },
+  {
+    "variant": "primary",
+    "colorway": "white",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/white/primary.svg"
+  },
+  {
+    "variant": "primary",
+    "colorway": "white",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/white/primary.png"
+  },
+  {
+    "variant": "primary",
+    "colorway": "black",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/black/primary.svg"
+  },
+  {
+    "variant": "primary",
+    "colorway": "black",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/black/primary.png"
+  },
+  {
+    "variant": "primary",
+    "colorway": "maroon",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/maroon/primary.svg"
+  },
+  {
+    "variant": "primary",
+    "colorway": "maroon",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/maroon/primary.png"
+  },
+  {
+    "variant": "logomark",
+    "colorway": "red",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/red/logomark.svg"
+  },
+  {
+    "variant": "logomark",
+    "colorway": "red",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/red/logomark.png"
+  },
+  {
+    "variant": "logomark",
+    "colorway": "white",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/white/logomark.svg"
+  },
+  {
+    "variant": "logomark",
+    "colorway": "white",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/white/logomark.png"
+  },
+  {
+    "variant": "logomark",
+    "colorway": "black",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/black/logomark.svg"
+  },
+  {
+    "variant": "logomark",
+    "colorway": "black",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/black/logomark.png"
+  },
+  {
+    "variant": "logomark",
+    "colorway": "maroon",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/maroon/logomark.svg"
+  },
+  {
+    "variant": "logomark",
+    "colorway": "maroon",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/maroon/logomark.png"
+  },
+  {
+    "variant": "logotype",
+    "colorway": "red",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/red/logotype.svg"
+  },
+  {
+    "variant": "logotype",
+    "colorway": "red",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/red/logotype.png"
+  },
+  {
+    "variant": "logotype",
+    "colorway": "white",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/white/logotype.svg"
+  },
+  {
+    "variant": "logotype",
+    "colorway": "white",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/white/logotype.png"
+  },
+  {
+    "variant": "logotype",
+    "colorway": "black",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/black/logotype.svg"
+  },
+  {
+    "variant": "logotype",
+    "colorway": "black",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/black/logotype.png"
+  },
+  {
+    "variant": "logotype",
+    "colorway": "maroon",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/maroon/logotype.svg"
+  },
+  {
+    "variant": "logotype",
+    "colorway": "maroon",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/maroon/logotype.png"
+  },
+  {
+    "variant": "mba-logo",
+    "colorway": "red",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/red/mba-logo.svg"
+  },
+  {
+    "variant": "mba-logo",
+    "colorway": "red",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/red/mba-logo.png"
+  },
+  {
+    "variant": "mba-logo",
+    "colorway": "white",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/white/mba-logo.svg"
+  },
+  {
+    "variant": "mba-logo",
+    "colorway": "white",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/white/mba-logo.png"
+  },
+  {
+    "variant": "mba-logo",
+    "colorway": "black",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/black/mba-logo.svg"
+  },
+  {
+    "variant": "mba-logo",
+    "colorway": "black",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/black/mba-logo.png"
+  },
+  {
+    "variant": "mba-logo",
+    "colorway": "maroon",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/maroon/mba-logo.svg"
+  },
+  {
+    "variant": "mba-logo",
+    "colorway": "maroon",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/maroon/mba-logo.png"
+  },
+  {
+    "variant": "mba-letters",
+    "colorway": "red",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/red/mba-letters.svg"
+  },
+  {
+    "variant": "mba-letters",
+    "colorway": "red",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/red/mba-letters.png"
+  },
+  {
+    "variant": "mba-letters",
+    "colorway": "white",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/white/mba-letters.svg"
+  },
+  {
+    "variant": "mba-letters",
+    "colorway": "white",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/white/mba-letters.png"
+  },
+  {
+    "variant": "mba-letters",
+    "colorway": "black",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/black/mba-letters.svg"
+  },
+  {
+    "variant": "mba-letters",
+    "colorway": "black",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/black/mba-letters.png"
+  },
+  {
+    "variant": "submark-civil",
+    "colorway": "red",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/red/submark-civil.svg"
+  },
+  {
+    "variant": "submark-civil",
+    "colorway": "red",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/red/submark-civil.png"
+  },
+  {
+    "variant": "submark-civil",
+    "colorway": "white",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/white/submark-civil.svg"
+  },
+  {
+    "variant": "submark-civil",
+    "colorway": "white",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/white/submark-civil.png"
+  },
+  {
+    "variant": "submark-civil",
+    "colorway": "black",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/black/submark-civil.svg"
+  },
+  {
+    "variant": "submark-civil",
+    "colorway": "black",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/black/submark-civil.png"
+  },
+  {
+    "variant": "submark-structural",
+    "colorway": "red",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/red/submark-structural.svg"
+  },
+  {
+    "variant": "submark-structural",
+    "colorway": "red",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/red/submark-structural.png"
+  },
+  {
+    "variant": "submark-structural",
+    "colorway": "white",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/white/submark-structural.svg"
+  },
+  {
+    "variant": "submark-structural",
+    "colorway": "white",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/white/submark-structural.png"
+  },
+  {
+    "variant": "submark-structural",
+    "colorway": "black",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/black/submark-structural.svg"
+  },
+  {
+    "variant": "submark-structural",
+    "colorway": "black",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/black/submark-structural.png"
+  },
+  {
+    "variant": "submark-geotechnical",
+    "colorway": "red",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/red/submark-geotechnical.svg"
+  },
+  {
+    "variant": "submark-geotechnical",
+    "colorway": "red",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/red/submark-geotechnical.png"
+  },
+  {
+    "variant": "submark-geotechnical",
+    "colorway": "white",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/white/submark-geotechnical.svg"
+  },
+  {
+    "variant": "submark-geotechnical",
+    "colorway": "white",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/white/submark-geotechnical.png"
+  },
+  {
+    "variant": "submark-geotechnical",
+    "colorway": "black",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/black/submark-geotechnical.svg"
+  },
+  {
+    "variant": "submark-geotechnical",
+    "colorway": "black",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/black/submark-geotechnical.png"
+  },
+  {
+    "variant": "submark-civil-stacked",
+    "colorway": "red",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/red/submark-civil-stacked.svg"
+  },
+  {
+    "variant": "submark-civil-stacked",
+    "colorway": "red",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/red/submark-civil-stacked.png"
+  },
+  {
+    "variant": "submark-civil-stacked",
+    "colorway": "white",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/white/submark-civil-stacked.svg"
+  },
+  {
+    "variant": "submark-civil-stacked",
+    "colorway": "white",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/white/submark-civil-stacked.png"
+  },
+  {
+    "variant": "submark-civil-stacked",
+    "colorway": "black",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/black/submark-civil-stacked.svg"
+  },
+  {
+    "variant": "submark-civil-stacked",
+    "colorway": "black",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/black/submark-civil-stacked.png"
+  },
+  {
+    "variant": "submark-structural-stacked",
+    "colorway": "red",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/red/submark-structural-stacked.svg"
+  },
+  {
+    "variant": "submark-structural-stacked",
+    "colorway": "red",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/red/submark-structural-stacked.png"
+  },
+  {
+    "variant": "submark-structural-stacked",
+    "colorway": "white",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/white/submark-structural-stacked.svg"
+  },
+  {
+    "variant": "submark-structural-stacked",
+    "colorway": "white",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/white/submark-structural-stacked.png"
+  },
+  {
+    "variant": "submark-structural-stacked",
+    "colorway": "black",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/black/submark-structural-stacked.svg"
+  },
+  {
+    "variant": "submark-structural-stacked",
+    "colorway": "black",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/black/submark-structural-stacked.png"
+  },
+  {
+    "variant": "submark-geotechnical-stacked",
+    "colorway": "red",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/red/submark-geotechnical-stacked.svg"
+  },
+  {
+    "variant": "submark-geotechnical-stacked",
+    "colorway": "red",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/red/submark-geotechnical-stacked.png"
+  },
+  {
+    "variant": "submark-geotechnical-stacked",
+    "colorway": "white",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/white/submark-geotechnical-stacked.svg"
+  },
+  {
+    "variant": "submark-geotechnical-stacked",
+    "colorway": "white",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/white/submark-geotechnical-stacked.png"
+  },
+  {
+    "variant": "submark-geotechnical-stacked",
+    "colorway": "black",
+    "group": "logos",
+    "format": "svg",
+    "path": "public/assets/logos/black/submark-geotechnical-stacked.svg"
+  },
+  {
+    "variant": "submark-geotechnical-stacked",
+    "colorway": "black",
+    "group": "logos",
+    "format": "png",
+    "path": "public/assets/logos/black/submark-geotechnical-stacked.png"
+  },
+  {
+    "variant": "geometric-1",
+    "colorway": "red",
+    "group": "graphics",
+    "format": "svg",
+    "path": "public/assets/graphics/red/geometric-1.svg"
+  },
+  {
+    "variant": "geometric-1",
+    "colorway": "red",
+    "group": "graphics",
+    "format": "png",
+    "path": "public/assets/graphics/red/geometric-1.png"
+  },
+  {
+    "variant": "geometric-1",
+    "colorway": "maroon",
+    "group": "graphics",
+    "format": "svg",
+    "path": "public/assets/graphics/maroon/geometric-1.svg"
+  },
+  {
+    "variant": "geometric-1",
+    "colorway": "maroon",
+    "group": "graphics",
+    "format": "png",
+    "path": "public/assets/graphics/maroon/geometric-1.png"
+  },
+  {
+    "variant": "geometric-1",
+    "colorway": "white",
+    "group": "graphics",
+    "format": "svg",
+    "path": "public/assets/graphics/white/geometric-1.svg"
+  },
+  {
+    "variant": "geometric-1",
+    "colorway": "white",
+    "group": "graphics",
+    "format": "png",
+    "path": "public/assets/graphics/white/geometric-1.png"
+  },
+  {
+    "variant": "geometric-2",
+    "colorway": "red",
+    "group": "graphics",
+    "format": "svg",
+    "path": "public/assets/graphics/red/geometric-2.svg"
+  },
+  {
+    "variant": "geometric-2",
+    "colorway": "red",
+    "group": "graphics",
+    "format": "png",
+    "path": "public/assets/graphics/red/geometric-2.png"
+  },
+  {
+    "variant": "geometric-2",
+    "colorway": "maroon",
+    "group": "graphics",
+    "format": "svg",
+    "path": "public/assets/graphics/maroon/geometric-2.svg"
+  },
+  {
+    "variant": "geometric-2",
+    "colorway": "maroon",
+    "group": "graphics",
+    "format": "png",
+    "path": "public/assets/graphics/maroon/geometric-2.png"
+  },
+  {
+    "variant": "geometric-2",
+    "colorway": "white",
+    "group": "graphics",
+    "format": "svg",
+    "path": "public/assets/graphics/white/geometric-2.svg"
+  },
+  {
+    "variant": "geometric-2",
+    "colorway": "white",
+    "group": "graphics",
+    "format": "png",
+    "path": "public/assets/graphics/white/geometric-2.png"
+  },
+  {
+    "variant": "geometric-3",
+    "colorway": "red",
+    "group": "graphics",
+    "format": "svg",
+    "path": "public/assets/graphics/red/geometric-3.svg"
+  },
+  {
+    "variant": "geometric-3",
+    "colorway": "red",
+    "group": "graphics",
+    "format": "png",
+    "path": "public/assets/graphics/red/geometric-3.png"
+  },
+  {
+    "variant": "geometric-3",
+    "colorway": "maroon",
+    "group": "graphics",
+    "format": "svg",
+    "path": "public/assets/graphics/maroon/geometric-3.svg"
+  },
+  {
+    "variant": "geometric-3",
+    "colorway": "maroon",
+    "group": "graphics",
+    "format": "png",
+    "path": "public/assets/graphics/maroon/geometric-3.png"
+  },
+  {
+    "variant": "geometric-3",
+    "colorway": "white",
+    "group": "graphics",
+    "format": "svg",
+    "path": "public/assets/graphics/white/geometric-3.svg"
+  },
+  {
+    "variant": "geometric-3",
+    "colorway": "white",
+    "group": "graphics",
+    "format": "png",
+    "path": "public/assets/graphics/white/geometric-3.png"
+  },
+  {
+    "variant": "outlined-mark",
+    "colorway": "white",
+    "group": "graphics",
+    "format": "svg",
+    "path": "public/assets/graphics/white/outlined-mark.svg"
+  },
+  {
+    "variant": "outlined-mark",
+    "colorway": "white",
+    "group": "graphics",
+    "format": "png",
+    "path": "public/assets/graphics/white/outlined-mark.png"
+  },
+  {
+    "variant": "outlined-mark",
+    "colorway": "black",
+    "group": "graphics",
+    "format": "svg",
+    "path": "public/assets/graphics/black/outlined-mark.svg"
+  },
+  {
+    "variant": "outlined-mark",
+    "colorway": "black",
+    "group": "graphics",
+    "format": "png",
+    "path": "public/assets/graphics/black/outlined-mark.png"
+  },
+  {
+    "variant": "outlined-mark",
+    "colorway": "red",
+    "group": "graphics",
+    "format": "svg",
+    "path": "public/assets/graphics/red/outlined-mark.svg"
+  },
+  {
+    "variant": "outlined-mark",
+    "colorway": "red",
+    "group": "graphics",
+    "format": "png",
+    "path": "public/assets/graphics/red/outlined-mark.png"
+  },
+  {
+    "variant": "outlined-mark",
+    "colorway": "maroon",
+    "group": "graphics",
+    "format": "svg",
+    "path": "public/assets/graphics/maroon/outlined-mark.svg"
+  },
+  {
+    "variant": "outlined-mark",
+    "colorway": "maroon",
+    "group": "graphics",
+    "format": "png",
+    "path": "public/assets/graphics/maroon/outlined-mark.png"
+  },
+  {
+    "variant": "systems-logo",
+    "colorway": "systems-grey",
+    "group": "systems",
+    "format": "svg",
+    "path": "public/assets/systems/systems-grey/systems-logo.svg"
+  },
+  {
+    "variant": "systems-logo",
+    "colorway": "systems-grey",
+    "group": "systems",
+    "format": "png",
+    "path": "public/assets/systems/systems-grey/systems-logo.png"
+  },
+  {
+    "variant": "systems-logo",
+    "colorway": "black",
+    "group": "systems",
+    "format": "svg",
+    "path": "public/assets/systems/black/systems-logo.svg"
+  },
+  {
+    "variant": "systems-logo",
+    "colorway": "black",
+    "group": "systems",
+    "format": "png",
+    "path": "public/assets/systems/black/systems-logo.png"
+  },
+  {
+    "variant": "systems-logo",
+    "colorway": "white",
+    "group": "systems",
+    "format": "svg",
+    "path": "public/assets/systems/white/systems-logo.svg"
+  },
+  {
+    "variant": "systems-logo",
+    "colorway": "white",
+    "group": "systems",
+    "format": "png",
+    "path": "public/assets/systems/white/systems-logo.png"
+  }
+]
