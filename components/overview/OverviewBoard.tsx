@@ -191,7 +191,7 @@ export const MarketMap = () => {
         <span className="map-ax map-x-low">{view.x.low}</span>
         <span className="map-ax map-x-high">{view.x.high}</span>
         {players.map((p) => (
-          <span key={p.id} className={`map-dot${p.us ? ' is-us' : ''}`} style={{ left: `${clamp(p.x)}%`, top: `${100 - clamp(p.y)}%` }}>
+          <span key={p.id} className={`map-dot${p.us ? ' is-us' : ''}${clamp(p.x) > 60 ? ' is-right' : ''}`} style={{ left: `${clamp(p.x)}%`, top: `${100 - clamp(p.y)}%` }}>
             <i aria-hidden="true" /><b>{p.name || 'Unnamed'}</b>
           </span>
         ))}

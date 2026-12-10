@@ -265,7 +265,7 @@ const GuidelinesPage = () => (
             <div><span className="mono-k">Do</span><ul className="rule-list">{b.voice.style.do.map((x) => <li key={x}>{x}</li>)}</ul></div>
             <div><span className="mono-k">Don&apos;t</span><ul className="rule-list">{b.voice.style.dont.map((x) => <li key={x}>{x}</li>)}</ul></div>
           </div>
-          <ul className="rule-list tips">{b.voice.tips.map((t) => <li key={t.name}><strong>{t.name}.</strong> {t.rule}</li>)}</ul>
+          <ul className="rule-list tips">{b.voice.tips.map((t) => <li key={t.name}><span><strong>{t.name}.</strong> {t.rule}</span></li>)}</ul>
         </Sub>
         <Sub title="One-liners">
           <CopyValue variant="block" value={b.messaging.one_liners.mba}><span className="mono-k">MBA Engineers</span><br />{b.messaging.one_liners.mba}</CopyValue>

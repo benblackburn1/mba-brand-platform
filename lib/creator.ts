@@ -222,14 +222,22 @@ export const draw = async (canvas: HTMLCanvasElement, d: Design) => {
       const by = land ? M : split + M;
       const bw = land ? W * 0.54 - M * 2 : W - M * 2;
       const markH = Math.round(Math.min(W, H) * 0.07);
-      const bh = (land ? H : H - split) - M * 2 - markH - M * 0.7;
+      const maxBh = (land ? H : H - split) - M * 2 - markH - M * 0.7;
+      const cs = 18 * unit;
+      const pad = cs * 2.6;
+      // Measure first (drawn off-canvas), so the box hugs its text like the guide's postcard (4.1.2).
+      const measure = (dry: boolean, y0: number) => {
+        const col = dry ? 'rgba(0,0,0,0)' : C.white;
+        const hH = text(ctx, d.headline, { x: bx + pad, y: y0 + pad, maxW: bw - pad * 2, size: headSize(land ? 84 : 84), minSize: 34, maxLines: 4, weight: 700, color: col, leading: 1.06, tracking: -0.015, maxH: maxBh - pad * 2 - (d.body ? 110 * unit : 0) });
+        const bH = d.body ? text(ctx, d.body, { x: bx + pad, y: y0 + pad + hH + 22 * unit, maxW: bw - pad * 2, size: bodySize, minSize: 30, maxLines: 3, color: col, leading: 1.3, maxH: maxBh - pad * 2 - hH - 22 * unit }) : 0;
+        return hH + (d.body ? 22 * unit + bH : 0);
+      };
+      const contentH = measure(true, -10000);
+      const bh = Math.min(maxBh, Math.max(contentH + pad * 2, maxBh * (land ? 0.7 : 0.5)));
       ctx.strokeStyle = C.white; ctx.lineWidth = Math.max(2, 2 * unit);
       ctx.strokeRect(bx, by, bw, bh);
-      const cs = 18 * unit;
       for (const [cx, cy] of [[bx + cs * 1.2, by + cs * 1.2], [bx + bw - cs * 1.2, by + cs * 1.2], [bx + cs * 1.2, by + bh - cs * 1.2], [bx + bw - cs * 1.2, by + bh - cs * 1.2]]) cross(ctx, cx, cy, cs, C.white, Math.max(1.5, 1.6 * unit));
-      const pad = cs * 2.6;
-      const hH = text(ctx, d.headline, { x: bx + pad, y: by + pad, maxW: bw - pad * 2, size: headSize(land ? 54 : 68), minSize: 34, maxLines: 4, weight: 700, color: C.white, leading: 1.08, tracking: -0.01, maxH: bh - pad * 2 - (d.body ? 110 * unit : 0) });
-      if (d.body) text(ctx, d.body, { x: bx + pad, y: by + pad + hH + 20 * unit, maxW: bw - pad * 2, size: bodySize, minSize: 30, maxLines: 3, color: C.white, leading: 1.3, maxH: bh - pad * 2 - hH - 20 * unit });
+      measure(false, by);
       const mark = await loadImage(asset.logo('logomark', 'white'));
       const mw = (mark.naturalWidth / mark.naturalHeight) * markH;
       ctx.drawImage(mark, bx, H - M - markH, mw, markH);
@@ -285,13 +293,14 @@ export const draw = async (canvas: HTMLCanvasElement, d: Design) => {
       const hH = text(ctx, d.headline, { x: m, y: headTop, maxW: (land ? W * 0.5 : W) - m * 2, size: Math.round(W * (land ? 0.05 : 0.065)), minSize: 30, maxLines: 4, weight: 700, color: C.black, leading: 1.1, tracking: -0.02 });
       const metaY = headTop + hH + W * 0.03;
       ctx.font = `400 ${Math.round(W * 0.0165)}px ${SANS}`; ctx.fillStyle = C.black;
-      wrap(ctx, (d.body || 'Project name and location').trim(), W * 0.3).slice(0, 3).forEach((l, i) => ctx.fillText(l, m, metaY + i * W * 0.02));
+      wrap(ctx, (d.body || 'Project name and location').trim(), land ? W * 0.14 : W * 0.3).slice(0, 3).forEach((l, i) => ctx.fillText(l, m, metaY + i * W * 0.02));
       ctx.font = `400 ${Math.round(W * 0.0115)}px ${MONO}`;
-      const colX = land ? W * 0.27 : W * 0.5;
+      const colX = land ? W * 0.17 : W * 0.5;
+      const colGap = land ? W * 0.155 : W * 0.17;
       ctx.fillText('MBA PROJECT NUMBER:', colX, metaY);
       ctx.fillText('00-000.00', colX, metaY + W * 0.028);
-      ctx.fillText('PREPARED FOR:', colX + W * 0.17, metaY);
-      ctx.fillText('Client name', colX + W * 0.17, metaY + W * 0.028);
+      ctx.fillText('PREPARED FOR:', colX + colGap, metaY);
+      ctx.fillText('Client name', colX + colGap, metaY + W * 0.028);
       const photoTop = land ? 0 : Math.max(metaY + W * 0.09, H * 0.4);
       if (land) {
         if (img) { ctx.save(); ctx.filter = 'grayscale(1)'; if (slate) ctx.globalCompositeOperation = 'multiply'; cover(ctx, img, W * 0.5, slate ? m : 0, W * 0.5 - (slate ? m : 0), H - (slate ? m * 2 : 0)); ctx.restore(); }

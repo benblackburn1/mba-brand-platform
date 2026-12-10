@@ -66,3 +66,8 @@
 .draft h3 { margin: 0; font-size: 22px; line-height: 1.1; font-weight: 700; letter-spacing: -0.01em; }
 .draft p { margin: 0; font-size: 14px; }
 .draft .btn { margin-top: auto; align-self: flex-start; }
+@media (max-width: 1099px) {
+  .studio-preview { order: -1; }
+  .preview-stage .preview-canvas { max-height: 56vh; width: auto; max-width: 100%; }
+  .drafts { order: 1; }
+}
