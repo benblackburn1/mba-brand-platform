@@ -1,0 +1,22 @@
+{
+  "_inferred": true,
+  "note": "The guide shows grid alignment (1.1) but gives no column spec. Observed in the 1920 x 1080 guide pages: a left text column of about 25%, a hairline divider, content to the right, about 30 px outer margin at 1920.",
+  "breakpoints": {
+    "mobile": {
+      "columns": 4,
+      "margin": 16,
+      "gutter": 16
+    },
+    "tablet": {
+      "columns": 8,
+      "margin": 32,
+      "gutter": 24
+    },
+    "desktop": {
+      "columns": 12,
+      "margin": 48,
+      "gutter": 24,
+      "max": 1320
+    }
+  }
+}
