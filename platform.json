@@ -1,0 +1,4 @@
+{
+  "$comment": "Which brand this deployment of the platform serves. Everything brand-specific is read from brands/<brand>.config.json.",
+  "brand": "mba"
+}
