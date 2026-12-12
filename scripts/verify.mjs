@@ -1,7 +1,7 @@
 // Playwright pass over a running server: desktop 1440 and iPhone 13, light and dark. Checks horizontal scroll and
 // console errors on every page, edits a goal and checks it survives a reload and a reset, makes and exports a post
 // for MBA and for MBA Systems, and saves screenshots at deviceScaleFactor 2.
-//   node scripts/verify.mjs [--base http://localhost:3100] [--out ../mba-brand-platform-renders]
+//   [GUIDE_PASSWORD=<the server's password>] node scripts/verify.mjs [--base http://localhost:3100] [--out ../mba-brand-platform-renders]
 import { createRequire } from 'node:module';
 import { mkdirSync, writeFileSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -55,10 +55,28 @@ const fullShot = async (page, file) => {
   }
 };
 
+// The site sits behind a shared password. With GUIDE_PASSWORD in the environment (the same value the server has)
+// every browser context signs in through the form first. Without it the run only works against a server whose gate
+// is off: local development with no password set.
+const PASSWORD = process.env.GUIDE_PASSWORD ?? '';
+const signIn = async (ctx) => {
+  if (!PASSWORD) return;
+  const p = await ctx.newPage();
+  await p.goto(BASE + '/login', { waitUntil: 'load' });
+  await p.fill('#guide-password', PASSWORD);
+  await Promise.all([p.waitForURL((u) => u.pathname !== '/login'), p.click('button[type=submit]')]);
+  await p.close();
+};
+if (PASSWORD) {
+  const anon = await Promise.all(['/', '/tokens.json', '/tokens.css'].map((p) => fetch(BASE + p, { redirect: 'manual' }).then((r) => r.status)));
+  if (anon.every((s) => s !== 200)) pass(`signed out: page and token files are blocked (${anon.join(', ')})`); else fail(`signed out: something is reachable (${anon.join(', ')})`);
+}
+
 const browser = await chromium.launch();
 for (const vp of VIEWPORTS) {
   for (const theme of THEMES) {
     const ctx = await browser.newContext({ ...vp.opts, acceptDownloads: true });
+    await signIn(ctx);
     await ctx.addInitScript((t) => { try { localStorage.setItem('mba-platform-theme', t); } catch { /* blocked */ } }, theme);
     const page = await ctx.newPage();
     const errors = [];

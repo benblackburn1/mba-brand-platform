@@ -243,7 +243,11 @@ html.js .reveal.in { opacity: 1; transform: none; }
   .rail, .rail-scrim { transition: none; }
 }
 
-/* ---------- 404 ---------- */
+/* ---------- centred page (404, sign-in) ---------- */
 .gate { min-height: 100vh; min-height: 100dvh; display: grid; align-content: center; padding: 120px 20px; }
 .gate-card { width: 100%; max-width: 560px; display: grid; gap: 22px; }
 .gate h1 { font-size: clamp(26px, 3.4vw, 36px); line-height: 1.12; font-weight: 700; margin: 0; }
+.gate form { display: grid; gap: 14px; }
+.gate input[type='password'] { width: 100%; background: transparent; border: 0; border-bottom: 1px solid var(--line-strong); border-radius: 0; color: var(--fg); font: 500 clamp(20px, 2.6vw, 26px) / 1.2 var(--font-sans); padding: 10px 0; outline: none; }
+.gate input[type='password']:focus { border-color: var(--fg); }
+.gate .err { margin: 0; font-size: 15px; }

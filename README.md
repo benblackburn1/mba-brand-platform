@@ -18,10 +18,22 @@ The MBA Engineers brand in three screens: Overview (what MBA stands for, who it 
 
 ## Stack and checks
 
-Next.js 16 App Router (read `node_modules/next/dist/docs` before changing Next code; see AGENTS.md), Tailwind v4 CSS-first, TypeScript. No password; `noindex` headers and metadata keep it out of search.
+Next.js 16 App Router (read `node_modules/next/dist/docs` before changing Next code; see AGENTS.md), Tailwind v4 CSS-first, TypeScript. Every route sits behind a shared password (see Access); `noindex` headers and metadata keep it out of search.
 
 - `npm run build`, `npm run lint`, `npm test`.
-- `node scripts/verify.mjs` runs the Playwright pass (desktop and phone, light and dark) against a running server and writes screenshots.
+- `node scripts/verify.mjs` runs the Playwright pass (desktop and phone, light and dark) against a running server and writes screenshots. Against a server with the gate on, run it with the same `GUIDE_PASSWORD` in the environment so it can sign in.
+
+## Access
+
+Every route sits behind one shared password: the pages, the files in `public/` (`mba.standards.md`, `tokens.json`, `tokens.css`, the brand pack, everything under `/assets/`), API routes and the image optimiser. `proxy.ts` checks every request; `lib/gate.ts` holds the logic.
+
+- Set `GUIDE_PASSWORD` in the host's environment (Vercel: Production and Preview) and, if you want the gate locally, in a gitignored `.env.local`. It is read on the server only and is never committed, sent to the browser or logged.
+- Unset in production: the site fails closed. Every page goes to `/login`, which says "This guide is not set up yet", and every file answers 503.
+- Unset in local development: the site is open and the server prints one line saying the gate is off.
+- Sign in at `/login`. The cookie (`guide_access`, httpOnly, 30 days) holds a signed token, never the password. Changing `GUIDE_PASSWORD` signs everyone out.
+- Sign out by opening `/logout`.
+- Left open, because the sign-in page needs them: `/login`, `/login/enter`, `/logout`, `/favicon.svg`, the platform fonts under `/fonts/` (open-licence stand-ins) and the hashed build files under `/_next/static/`.
+- A script or an agent that reads a file signs in first: POST `password=<value>` as a form to `/login/enter`, keep the `guide_access` cookie from the response and send it with each request. Without it, files answer 401.
 
 ## Fonts
 
